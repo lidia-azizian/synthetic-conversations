@@ -111,8 +111,3 @@ validation results, or live conversation previews.
 - Generate larger datasets with more diverse scenarios.
 - Include multilingual and multi-day conversations.
 - Introduce manual dialogue quality evaluation.
-
-## Links
-
-- [GitHub Repository](https://github.com/lidia-azizian/synthetic-conversations)
-- [Project Website](https://lidia-azizian.github.io/synthetic-conversations/)
