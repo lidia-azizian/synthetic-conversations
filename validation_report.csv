@@ -1,0 +1,6 @@
+conversation_id,valid_message_count,valid_participants,valid_date,chronological_order,sequential_message_ids,no_empty_messages,no_duplicate_messages,passed_checks,total_checks,validation_score,status
+CONV_001,True,True,True,True,True,True,True,7,7,100.0,PASS
+CONV_002,True,True,True,True,True,True,True,7,7,100.0,PASS
+CONV_003,True,True,True,True,True,True,True,7,7,100.0,PASS
+CONV_004,True,True,True,True,True,True,True,7,7,100.0,PASS
+CONV_005,True,True,True,True,True,True,True,7,7,100.0,PASS
